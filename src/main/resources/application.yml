@@ -1,0 +1,42 @@
+server:
+  port: 9520
+spring:
+  application:
+    name: scitech
+  datasource:
+    type: com.alibaba.druid.pool.DruidDataSource
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://115.29.176.26:3306/platform?serverTimezone=GMT%2B8&useSSL=false
+    username: root
+    password: a12bCd3_W45pUq6
+#    url: jdbc:mysql://localhost:3310/platform?serverTimezone=GMT%2B8&useSSL=false
+#    username: root
+#    password: 123456
+  data:
+    redis:
+      host: 115.29.176.26
+      port: 6379
+      password: hitlab522_1117
+  rabbitmq:
+    host: 115.29.176.26
+    port: 5673
+    username: guest
+    password: guest
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+  mvc:
+    format:
+      # Query参数，时间格式（转换 java.util.Date）
+      date: yyyy-MM-dd HH:mm:ss
+    cross-origin:
+      allowed-origins: "*"
+      allowed-methods: "*"
+      allowed-headers: "*"
+      allow-credentials: true
+      max-age: 3600
+mybatis:
+  configuration:
+    cache-enabled:
+      local-cache-scope: statement
