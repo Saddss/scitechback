@@ -1,9 +1,9 @@
 package com.app.scitech;
 
-import com.app.scitech.dto.req.UserLoginReqDTO;
-import com.app.scitech.dto.req.UserRegisterReqDTO;
-import com.app.scitech.dto.resp.UserLoginRespDTO;
-import com.app.scitech.dto.resp.UserInfoRespDTO;
+import com.app.scitech.dao.dto.req.UserLoginReqDTO;
+import com.app.scitech.dao.dto.req.UserRegisterReqDTO;
+import com.app.scitech.dao.dto.resp.UserLoginRespDTO;
+import com.app.scitech.dao.dto.resp.UserInfoRespDTO;
 import com.app.scitech.service.UserService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

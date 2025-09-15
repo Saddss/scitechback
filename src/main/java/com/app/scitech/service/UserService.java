@@ -1,13 +1,13 @@
 package com.app.scitech.service;
 
-import com.app.scitech.dto.req.UserLoginReqDTO;
-import com.app.scitech.dto.req.UserRegisterReqDTO;
-import com.app.scitech.dto.req.UserUpdateReqDTO;
-import com.app.scitech.dto.req.UserQueryByUsernameReqDTO;
-import com.app.scitech.dto.req.UserQueryByIdReqDTO;
-import com.app.scitech.dto.req.UserDeleteReqDTO;
-import com.app.scitech.dto.resp.UserInfoRespDTO;
-import com.app.scitech.dto.resp.UserLoginRespDTO;
+import com.app.scitech.dao.dto.req.UserLoginReqDTO;
+import com.app.scitech.dao.dto.req.UserRegisterReqDTO;
+import com.app.scitech.dao.dto.req.UserUpdateReqDTO;
+import com.app.scitech.dao.dto.req.UserQueryByUsernameReqDTO;
+import com.app.scitech.dao.dto.req.UserQueryByIdReqDTO;
+import com.app.scitech.dao.dto.req.UserDeleteReqDTO;
+import com.app.scitech.dao.dto.resp.UserInfoRespDTO;
+import com.app.scitech.dao.dto.resp.UserLoginRespDTO;
 import com.baomidou.mybatisplus.extension.service.IService;
 import com.app.scitech.dao.entity.UserInfo;
 

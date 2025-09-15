@@ -6,14 +6,14 @@ import com.app.scitech.common.convention.exception.ClientException;
 import com.app.scitech.common.convention.errorcode.BaseErrorCode;
 import com.app.scitech.dao.entity.UserInfo;
 import com.app.scitech.dao.mapper.UserInfoMapper;
-import com.app.scitech.dto.req.UserLoginReqDTO;
-import com.app.scitech.dto.req.UserRegisterReqDTO;
-import com.app.scitech.dto.req.UserUpdateReqDTO;
-import com.app.scitech.dto.req.UserQueryByUsernameReqDTO;
-import com.app.scitech.dto.req.UserQueryByIdReqDTO;
-import com.app.scitech.dto.req.UserDeleteReqDTO;
-import com.app.scitech.dto.resp.UserInfoRespDTO;
-import com.app.scitech.dto.resp.UserLoginRespDTO;
+import com.app.scitech.dao.dto.req.UserLoginReqDTO;
+import com.app.scitech.dao.dto.req.UserRegisterReqDTO;
+import com.app.scitech.dao.dto.req.UserUpdateReqDTO;
+import com.app.scitech.dao.dto.req.UserQueryByUsernameReqDTO;
+import com.app.scitech.dao.dto.req.UserQueryByIdReqDTO;
+import com.app.scitech.dao.dto.req.UserDeleteReqDTO;
+import com.app.scitech.dao.dto.resp.UserInfoRespDTO;
+import com.app.scitech.dao.dto.resp.UserLoginRespDTO;
 import com.app.scitech.service.UserService;
 import com.app.scitech.util.JWTUtil;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
@@ -23,7 +23,6 @@ import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
-import java.util.UUID;
 
 @Service
 @Slf4j

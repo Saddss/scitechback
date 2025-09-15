@@ -1,4 +1,4 @@
-package com.app.scitech.interceptor;
+package com.app.scitech.common.interceptor;
 
 import jakarta.annotation.PostConstruct;
 import jakarta.annotation.Resource;

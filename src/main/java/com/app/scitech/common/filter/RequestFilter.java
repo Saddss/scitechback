@@ -1,4 +1,4 @@
-package com.app.scitech.filter;
+package com.app.scitech.common.filter;
 
 import com.app.scitech.common.UserInfoContext;
 import com.app.scitech.dao.entity.UserInfo;

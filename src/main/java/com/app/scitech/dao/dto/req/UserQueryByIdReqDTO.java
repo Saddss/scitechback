@@ -1,4 +1,4 @@
-package com.app.scitech.dto.req;
+package com.app.scitech.dao.dto.req;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

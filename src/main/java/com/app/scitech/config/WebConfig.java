@@ -1,6 +1,6 @@
 package com.app.scitech.config;
 
-import com.app.scitech.filter.RequestFilter;
+import com.app.scitech.common.filter.RequestFilter;
 import org.springframework.boot.web.servlet.FilterRegistrationBean;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
